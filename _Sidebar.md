@@ -60,7 +60,7 @@
 ----
 
 ### 작성 양식 ✍🏻
-- [데일리 미팅]()
+- [데일리 미팅](https://github.com/seovalue/a-piece-of-cake/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85-%EC%9E%91%EC%84%B1-%EC%96%91%EC%8B%9D)
 - [회의록]()
 
 ----
