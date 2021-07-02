@@ -16,6 +16,8 @@
 ### 팀 문화 👨‍👩‍👧‍👧
 - [팀 문화](/) <br>
 
+----
+
 ### 팀 규칙 🤝
 - [Branch Strategy](/) <br>
 - [Commit Convention](/) <br>
@@ -48,8 +50,17 @@
   </ul>
 </details>
 
+----
 
 ### 회의록 🗓
 <details>
   <summary><b>Week 1</b></summary>
 </details>
+
+----
+
+### 작성 양식 ✍🏻
+- [데일리 미팅]()
+- [회의록]()
+
+----
