@@ -42,6 +42,9 @@
 ### 데일리 미팅 🌟
 <details>
   <summary><b>Week 1</b></summary>
+  <ul>
+    <li><a href='https://github.com/seovalue/a-piece-of-cake/wiki/7%EC%9B%941%EC%9D%BC(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85'>7월1일</a></li>
+  </ul>
 </details>
 
 
